@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aftellen</string>
+    <string name="widget_name">Aftellen (3 momenten)</string>
+    <string name="widget_description">Drie aftelmomenten onder elkaar, met een ring die voller loopt.</string>
+    <string name="intro">Stel hieronder maximaal drie momenten in. Wijzigingen worden direct bewaard.</string>
+    <string name="name_hint">Naam (bijv. Vakantie)</string>
+    <string name="clear">Wissen</string>
+    <string name="hint_widget">Widget plaatsen: houd een lege plek op je startscherm ingedrukt → Widgets → Aftellen.</string>
+</resources>
